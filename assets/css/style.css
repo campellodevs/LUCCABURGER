@@ -331,7 +331,7 @@ footer .logo span {
     color: #cfcfcf;
 }
 
-/* Linha decorativa */
+
 .footer-info::before {
     content: "";
     display: block;
@@ -342,7 +342,7 @@ footer .logo span {
     border-radius: 10px;
 }
 
-/* Hover elegante */
+
 footer a:hover {
     color: #b21e35;
     transition: 0.3s;
